@@ -1,0 +1,6 @@
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueBO\bin\Debug\GestionHippiqueBO.dll
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueBO\bin\Debug\GestionHippiqueBO.pdb
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueBO\obj\Debug\GestionHippiqueBO.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueBO\obj\Debug\GestionHippiqueBO.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueBO\obj\Debug\GestionHippiqueBO.dll
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueBO\obj\Debug\GestionHippiqueBO.pdb

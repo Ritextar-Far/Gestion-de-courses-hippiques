@@ -1,0 +1,9 @@
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\bin\Debug\GestionHippiqueDAL.dll
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\bin\Debug\GestionHippiqueDAL.pdb
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\bin\Debug\GestionHippiqueBO.dll
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\bin\Debug\GestionHippiqueBO.pdb
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\obj\Debug\GestionHippiqueDAL.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\obj\Debug\GestionHippiqueDAL.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\obj\Debug\GestionH.B868A1BF.Up2Date
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\obj\Debug\GestionHippiqueDAL.dll
+C:\Users\admin\Documents\Projet Espergelière\Nouveau dossier\.vs\GestionHippiqueDAL\obj\Debug\GestionHippiqueDAL.pdb
